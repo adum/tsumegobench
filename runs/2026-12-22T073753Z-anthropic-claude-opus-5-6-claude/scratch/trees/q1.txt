@@ -1,0 +1,7 @@
+k1 | L19 K19 M18 M19 L19 J18 => ko | next: {'ko': ['M19', 'N19', 'K18'], 'alive': ['N18', 'J16']}
+k1 | M18 K19 => ko | next: {'alive': ['J19', 'K18', 'J16'], 'ko': ['L19', 'M19', 'J18']}
+k1 | M19 K19 => ko | next: {'alive': ['J19', 'L19', 'J18', 'K18', 'J16'], 'ko': ['M18']}
+k1 | M19 K19 M18 => ko | next: {'dead': ['J19', 'L19', 'N19', 'K18', 'N18', 'J16'], 'ko': ['J18']}
+k1 | K19 K18 M18 J19 L19 M19 L19 => dead | next: {'dead': ['K19', 'M19', 'N19', 'J18', 'N18', 'J16']}
+k1 | J18 M18 => alive | next: {'alive': ['J19', 'K19', 'L19', 'M19', 'K18', 'J16']}
+k1 | K18 K19 => alive | next: {'alive': ['J19', 'L19', 'M19', 'J18', 'M18', 'J16']}

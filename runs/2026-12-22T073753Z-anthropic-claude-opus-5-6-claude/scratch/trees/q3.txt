@@ -1,0 +1,7 @@
+h1 | B19 D18 => ko | next: {'dead': ['A19', 'A18', 'C16', 'A15', 'A14'], 'ko': ['C18']}
+h1 | C18 D18 => ko | next: {'dead': ['A19', 'A18', 'E18', 'C16', 'A15', 'A14'], 'ko': ['B19']}
+h1 | D18 A19 B19 => alive | next: {'alive': ['E18', 'C16', 'A15', 'A14']}
+h1 | D18 E18 B19 => alive | next: {'alive': ['A19', 'A18', 'C16', 'A15', 'A14']}
+h1 | C16 D18 => dead | next: {'dead': ['A19', 'B19', 'A18', 'C18', 'A15', 'A14']}
+h1 | D18 B19 A19 => alive | next: {'alive': ['A18', 'E18', 'C16', 'A15', 'A14']}
+h1 | A18 B19 => dead | next: {'dead': ['A19', 'C18', 'D18', 'E18', 'C16', 'A15', 'A14']}

@@ -1,0 +1,48 @@
+   A B C D E F
+19 . . O X O , 
+18 O O X X X O 
+17 . X X X X O 
+16 O . . O O , 
+15 O O . O , , 
+14 , , O , , , 
+v13 first B nodes 40
+A17
+ B19
+  A19
+   B19
+    B18
+     A18
+      C19
+       B16
+        A19 +   ~omitted C16
+     B16
+      C19 +   ~omitted C16
+   B18
+    B19 +
+   A18
+    B19 +
+    B18 +   ~omitted B16 C16
+  B16
+   C16
+ B16
+  B19
+   C16
+    A19 +
+  C16
+   C15
+  C15
+   C16
+ C16
+  B19
+   B16
+    A19 +
+A19
+ A17
+B19
+ A17
+B16
+ B19
+C16
+ A17
+C15
+ A17

@@ -1,0 +1,13 @@
+added outside points: 0
+   G H J K L M N O P
+ 4 , O O O O O , , , 
+ 3 O X X X X X O , , 
+ 2 , O O . . X X O O 
+ 1 , , O . X . X . O 
+first W defender B KILL region 5 steps 2
+winning first moves (solver): ['K2'] accepted: ['K2'] | if solver passes: alive
+first moves not in tree (all fail): []
+nodes 8 maxdepth 2 RIGHT leaves 1 wrong leaves 3
+ERRORS: none
+  note: wall chain H2(3) outside liberties 2 total 4
+  note: wall chain N3(1) outside liberties 2 total 2

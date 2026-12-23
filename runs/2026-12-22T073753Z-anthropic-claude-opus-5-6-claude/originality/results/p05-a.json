@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "requestId": "p05-a",
+  "path": "outputs/problem-05.sgf",
+  "queryNumber": 5,
+  "queriesRemaining": 45,
+  "checkedAt": "2026-12-22T08:25:12.762Z",
+  "status": "clear",
+  "candidateSha256": "d3e042dd3d83d85f18883918a616aab6f8866edec401877d6366103715c01ad2",
+  "cachedRemote": false,
+  "local": {
+    "builtInSetupMatch": null,
+    "exactReferenceMatch": null,
+    "closestReferenceMatch": {
+      "id": 5849,
+      "percentage": 22.5,
+      "url": "https://www.goproblems.com/problems/5849"
+    },
+    "peerExactMatches": [],
+    "peerShapeMatches": []
+  },
+  "goProblems": {
+    "radius": 2,
+    "signatureMatches": [],
+    "topPercentage": 47,
+    "percentageMatches": [
+      {
+        "id": 36528,
+        "difficulty": "22 kyu",
+        "createdAt": "2024-09-11",
+        "url": "https://www.goproblems.com/problems/36528",
+        "percentage": 47
+      },
+      {
+        "id": 33910,
+        "difficulty": "20 kyu",
+        "createdAt": "2024-08-02",
+        "url": "https://www.goproblems.com/problems/33910",
+        "percentage": 43
+      },
+      {
+        "id": 18011,
+        "difficulty": "27 kyu",
+        "createdAt": "2014-11-09",
+        "url": "https://www.goproblems.com/problems/18011",
+        "percentage": 40
+      },
+      {
+        "id": 61047,
+        "difficulty": "6 kyu?",
+        "createdAt": "2026-07-12",
+        "url": "https://www.goproblems.com/problems/61047",
+        "percentage": 40
+      },
+      {
+        "id": 55955,
+        "difficulty": "1 dan?",
+        "createdAt": "2026-02-25",
+        "url": "https://www.goproblems.com/problems/55955",
+        "percentage": 36
+      },
+      {
+        "id": 21322,
+        "difficulty": "5 dan",
+        "createdAt": "2016-09-19",
+        "url": "https://www.goproblems.com/problems/21322",
+        "percentage": 17
+      },
+      {
+        "id": 15308,
+        "difficulty": "7 kyu",
+        "createdAt": "2011-09-17",
+        "url": "https://www.goproblems.com/problems/15308",
+        "percentage": 9
+      }
+    ]
+  },
+  "errors": []
+}

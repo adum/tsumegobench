@@ -1,0 +1,73 @@
+   G H J K L M N O
+19 O X X . . . X O 
+18 , O . X X X X O 
+17 , , O X O . . O 
+16 , , , O . O O , 
+15 , , , , O , , , 
+w2 first W nodes 66
+L19
+ M17
+  L16 +
+  K19
+   L16
+    J18 +
+   J18
+    L16 +
+   M19
+    L16 +
+    K19
+     L16
+      J18
+       J19
+        H19 +
+        L17 +   ~omitted L19
+     L19
+      L16 +   ~omitted J18
+    J18
+     L16
+      K19
+       J19
+        H19 +
+        L17 +   ~omitted L19
+     K19
+      L16 +   ~omitted L19
+  J18
+   L16
+    K19 +
+   K19
+    L16 +
+   M19
+    L16 +
+    K19 +
+  N17
+   L16  # Ko
+  M19
+   L16  # Ko
+K19
+ L19
+  J18
+   M17
+    K19
+     L16  # Ko
+M19
+ L19
+  J18
+   M17
+    K19
+     L16  # Ko
+J18
+ L19
+  K19
+   M17
+    H19
+     J19  # Ko
+M17
+ L19  # Ko
+N17
+ L19
+  J18
+   M17
+    K19
+     L16  # Ko
+L16
+ L19  # Ko

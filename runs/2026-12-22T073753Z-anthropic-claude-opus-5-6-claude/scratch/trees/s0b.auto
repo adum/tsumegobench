@@ -1,0 +1,21 @@
+C19 +
+A19
+ C19
+B19
+ C19  # ko
+  C18
+   PASS  # opponent can ignore
+A18
+ C19  # ko
+  A17
+   A19  # ko
+C18
+ C19
+A17
+ C19  # ko
+  A18
+   A19  # ko
+F17
+ C19
+A16
+ C19

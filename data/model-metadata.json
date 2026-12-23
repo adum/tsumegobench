@@ -7,6 +7,17 @@
   },
   "models": [
     {
+      "id": "claude-opus-5.6",
+      "displayName": "Claude Opus 5.6",
+      "family": "Anthropic",
+      "releaseDate": "2026-12-21",
+      "icon": "/provider-icons/anthropic.svg",
+      "aliases": [
+        { "provider": "anthropic", "name": "claude-opus-5-6" },
+        { "provider": "anthropic", "name": "opus-5.6" }
+      ]
+    },
+    {
       "id": "gemini-4-carbon",
       "displayName": "Gemini 4 Carbon",
       "family": "Google",

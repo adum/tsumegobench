@@ -1,0 +1,56 @@
+   A B C D E F G
+19 . . O X O , , 
+18 . . . X O O , 
+17 X X X X O . O 
+16 . O O . O O , 
+15 O , O O , , , 
+m1b first W nodes 49
+B18
+ B19
+  A19
+   A18
+    B19
+     C18
+      B19 +
+   C18
+    B19
+     A18
+      B19 +
+  A18
+   C18
+  C18
+   A18
+ A18
+  B19 +
+  C18
+   B19
+  A16
+   B19  # Ko
+ C18
+  B19 +
+  D16
+   B19
+  A18
+   B19
+A19
+ B18  # Ko
+B19
+ B18
+  A16
+   D16
+    A18
+     A19  # Ko
+A18
+ B19
+C18
+ B19
+F17
+ B18
+A16
+ B19
+  B18
+   C18
+D16
+ B19
+  B18
+   C18

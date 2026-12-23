@@ -1,0 +1,45 @@
+   A B C D E F G
+19 . . X . . O , 
+18 O O X X . . O 
+17 X X X X X . O 
+16 O O O O O O , 
+l3 first B nodes 39
+E19
+ E18
+  F18
+   F17
+    E18
+     B19
+      A19 +
+  F17
+   F18
+    A19
+     D19  # Ko
+  D19
+   F18
+ F18
+  E18 +
+  F17
+   E18
+    A19
+     D19  # Ko
+  D19
+   E18
+ F17
+  E18 +
+  F18
+   E18
+    A19
+     D19  # Ko
+A19
+ E19
+B19
+ E19
+D19
+ E19
+E18
+ E19
+F18
+ E19
+F17
+ E19

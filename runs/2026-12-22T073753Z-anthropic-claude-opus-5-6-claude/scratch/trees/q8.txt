@@ -1,0 +1,5 @@
+e0 B18 A18 -> None
+e0 A17 A18 -> None
+e0 A19 A18 -> None
+e0 D18 A18 -> None
+e0 D19 A18 -> None

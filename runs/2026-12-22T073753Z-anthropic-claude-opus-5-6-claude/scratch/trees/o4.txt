@@ -1,0 +1,63 @@
+   A B C D E F G
+19 . . O X X . O 
+18 X X X O O O , 
+17 . X O , , , , 
+16 . . O , , , , 
+15 O . O , , , , 
+14 , O , , , , , 
+q7c first W nodes 55
+B19
+ A16
+  F19
+   D19
+    E19 +
+   A19
+    D19 +
+    E19
+     D19
+      C19 +
+  B16
+   A19  # ko
+  B15
+   A19  # ko
+ A19
+  A16 +
+  C19
+   A16
+    F19
+     D19
+      E19 +
+     B19
+      D19 +
+   B19
+    A16 +
+  F19
+   A16
+    C19
+     D19
+      E19 +
+     B19
+      D19 +
+   C19
+    A16 +
+   B19
+    A16 +
+    C19 +
+  B19
+   A16  # ko
+  A17
+   A16  # ko
+A19
+ B19  # ko
+F19
+ B19  # ko
+  D19
+   A16  # ko
+A17
+ B19  # ko
+A16
+ B19  # ko
+B16
+ B19  # ko
+B15
+ B19  # ko

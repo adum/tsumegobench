@@ -1,0 +1,13 @@
+added outside points: 0
+   Q R S T
+19 O X . . 
+18 O . X X 
+17 O X X . 
+16 O O X . 
+15 O X X O 
+14 , O O O 
+first B defender B LIVE region 5 steps 2
+winning first moves (solver): ['T16'] accepted: ['T16'] | if solver passes: dead
+first moves not in tree (all fail): []
+nodes 20 maxdepth 4 RIGHT leaves 2 wrong leaves 6
+ERRORS: none

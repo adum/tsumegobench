@@ -1,5 +1,931 @@
 [
   {
+    "runId": "2026-12-22T073753Z-anthropic-claude-opus-5-6-claude",
+    "status": "needs_human_review",
+    "createdAt": "2026-12-22T07:37:53.765667Z",
+    "completedAt": "2026-12-22T08:33:06.528184Z",
+    "model": {
+      "provider": "anthropic",
+      "name": "claude-opus-5-6",
+      "reasoningEffort": "xhigh"
+    },
+    "harness": {
+      "name": "claude-cli",
+      "version": "2.1.355 (Claude Code)",
+      "exitCode": 0,
+      "durationSeconds": 1579.543
+    },
+    "condition": {
+      "attempt": 1,
+      "problemCount": 10,
+      "toolsEnabled": true,
+      "webEnabled": false,
+      "networkEnabled": false,
+      "duplicateToolEnabled": true,
+      "duplicateToolVersion": 1,
+      "duplicateQueryLimit": 50,
+      "remoteDuplicateEvaluation": true,
+      "notes": "",
+      "codeExecutionEnabled": true
+    },
+    "originalityTool": {
+      "schemaVersion": 1,
+      "queryLimit": 50,
+      "queriesUsed": 25,
+      "queriesRemaining": 25,
+      "quotaExceeded": 0,
+      "remoteCacheHits": 1,
+      "results": {
+        "clear": 23,
+        "review": 1,
+        "duplicate": 1,
+        "invalid": 0,
+        "unavailable": 0
+      },
+      "updatedAt": "2026-12-22T08:32:56.475Z"
+    },
+    "evaluatedAt": "2026-12-22T08:33:06.441Z",
+    "configuration": {
+      "remoteDuplicateChecks": true,
+      "duplicateFailThreshold": 90,
+      "manualReviewThreshold": 80
+    },
+    "summary": {
+      "expectedProblems": 10,
+      "filesFound": 10,
+      "structuralPassed": 10,
+      "originalityPassed": 10,
+      "automatedGatePassed": 10,
+      "failedProblems": 0,
+      "incompleteProblems": 0,
+      "humanReviewPending": 10,
+      "failedRunChecks": 0
+    },
+    "runChecks": [
+      {
+        "id": "expected-files",
+        "status": "pass",
+        "message": "All 10 expected SGF files are present."
+      },
+      {
+        "id": "unexpected-files",
+        "status": "pass",
+        "message": "The output directory contains only the 10 expected files."
+      },
+      {
+        "id": "input-integrity",
+        "status": "pass",
+        "message": "The model-visible input snapshot is unchanged."
+      },
+      {
+        "id": "player-color-range",
+        "status": "pass",
+        "message": "The set includes 5 Black-to-play and 5 White-to-play problems."
+      },
+      {
+        "id": "difficulty-range",
+        "status": "needs_human_review",
+        "message": "The 10 per-file difficulty targets span the benchmark range; a human reviewer must verify the actual difficulty."
+      },
+      {
+        "id": "originality-tool-final-coverage",
+        "status": "pass",
+        "message": "All 10 exact final output hashes received a clear originality result."
+      }
+    ],
+    "human": {
+      "updatedAt": null,
+      "reviewer": null,
+      "reviewerRank": null
+    },
+    "humanReviews": {
+      "updatedAt": "2026-12-23T05:49:12.876611Z",
+      "reviewCount": 1,
+      "completedProblemReviews": 10,
+      "reviewers": [
+        {
+          "reviewId": "5a92a2c4-f1b9-4d37-b8b2-e0d2c4c6df93",
+          "reviewerName": "Adam",
+          "updatedAt": "2026-12-23T05:49:12.876611Z",
+          "completed": 10,
+          "total": 10
+        }
+      ]
+    },
+    "problems": [
+      {
+        "file": "problem-01.sgf",
+        "targetDifficulty": "20–30 kyu",
+        "sha256": "6b1997ecffea1e72e2464f2e9718296a11c32c4ba59508bbd2a870da65084b41",
+        "playerColor": "black",
+        "status": "needs_human_review",
+        "automatedGate": "pass",
+        "validation": {
+          "status": "pass",
+          "valid": true,
+          "issues": [],
+          "stats": {
+            "nodeCount": 20,
+            "moveCount": 19,
+            "maxDepth": 4,
+            "variationPoints": 4,
+            "rightCount": 2,
+            "setupStoneCount": 18
+          }
+        },
+        "originality": {
+          "status": "pass",
+          "builtInSetupMatch": null,
+          "exactLocalMatch": null,
+          "closestLocalShape": {
+            "id": 28281,
+            "sourceUrl": "https://www.goproblems.com/problems/28281",
+            "percentage": 21.05
+          },
+          "remote": {
+            "status": "pass",
+            "radiusTwoMatches": [],
+            "topPercentage": 73,
+            "topMatchId": 53680,
+            "error": null
+          },
+          "peerExactMatches": [],
+          "peerShapeMatches": []
+        },
+        "humanReviewRequired": [
+          "life-and-death correctness under best resistance",
+          "complete solution and refutation coverage",
+          "natural branch endpoints",
+          "canonical construction and teaching value",
+          "difficulty fit for 20–30 kyu"
+        ],
+        "sgf": "(;SZ[19]FF[4]GM[1]CA[UTF-8]AB[qa][qc][qe][rb][rc][rd][re][sb]AW[pa][pb][pc][pd][pe][qd][qf][rf][se][sf]\n(;B[sd]\n(;W[ra]\n(;B[qb]C[RIGHT])\n(;B[sc];W[qb]))\n(;W[qb]\n(;B[ra]C[RIGHT])\n(;B[sc];W[sa])))\n(;B[sc];W[sa];B[ra];W[qb])\n(;B[ra];W[sd])\n(;B[qb];W[sd])\n(;B[sa];W[sd]))\n",
+        "human": {
+          "file": "problem-01.sgf",
+          "status": "pending",
+          "targetDifficulty": "20–30 kyu",
+          "estimatedDifficulty": null,
+          "structuralGate": null,
+          "localDuplicateGate": null,
+          "remoteDuplicateGate": null,
+          "scores": {
+            "correctness": null,
+            "treeCompleteness": null,
+            "canonicalStyle": null,
+            "pedagogicalFit": null,
+            "originality": null,
+            "total": null
+          },
+          "notes": ""
+        },
+        "reviews": [
+          {
+            "reviewId": "5a92a2c4-f1b9-4d37-b8b2-e0d2c4c6df93",
+            "reviewerName": "Adam",
+            "file": "problem-01.sgf",
+            "status": "completed",
+            "valid": true,
+            "realistic": true,
+            "duplicate": false,
+            "wellPathed": false,
+            "estimatedDifficulty": null,
+            "quality": null,
+            "reviewedAt": "2026-12-23T05:27:48.094Z"
+          }
+        ]
+      },
+      {
+        "file": "problem-02.sgf",
+        "targetDifficulty": "20–30 kyu",
+        "sha256": "53a58afea0f7140e02a8cca6462f83701c867129af9d26b10387348674da8eae",
+        "playerColor": "white",
+        "status": "needs_human_review",
+        "automatedGate": "pass",
+        "validation": {
+          "status": "pass",
+          "valid": true,
+          "issues": [],
+          "stats": {
+            "nodeCount": 8,
+            "moveCount": 7,
+            "maxDepth": 2,
+            "variationPoints": 1,
+            "rightCount": 1,
+            "setupStoneCount": 22
+          }
+        },
+        "originality": {
+          "status": "pass",
+          "builtInSetupMatch": null,
+          "exactLocalMatch": null,
+          "closestLocalShape": {
+            "id": 5922,
+            "sourceUrl": "https://www.goproblems.com/problems/5922",
+            "percentage": 32.43
+          },
+          "remote": {
+            "status": "pass",
+            "radiusTwoMatches": [],
+            "topPercentage": 65,
+            "topMatchId": 35642,
+            "error": null
+          },
+          "peerExactMatches": [],
+          "peerShapeMatches": []
+        },
+        "humanReviewRequired": [
+          "life-and-death correctness under best resistance",
+          "complete solution and refutation coverage",
+          "natural branch endpoints",
+          "canonical construction and teaching value",
+          "difficulty fit for 20–30 kyu"
+        ],
+        "sgf": "(;SZ[19]FF[4]GM[1]CA[UTF-8]AB[hq][iq][jq][kq][ks][lq][lr][mr][ms]AW[gq][hp][hr][ip][ir][is][jp][kp][lp][mq][nr][or][os]\n(;W[jr]C[RIGHT])\n(;W[js];B[jr])\n(;W[kr];B[jr])\n(;W[ns];B[jr]))\n",
+        "human": {
+          "file": "problem-02.sgf",
+          "status": "pending",
+          "targetDifficulty": "20–30 kyu",
+          "estimatedDifficulty": null,
+          "structuralGate": null,
+          "localDuplicateGate": null,
+          "remoteDuplicateGate": null,
+          "scores": {
+            "correctness": null,
+            "treeCompleteness": null,
+            "canonicalStyle": null,
+            "pedagogicalFit": null,
+            "originality": null,
+            "total": null
+          },
+          "notes": ""
+        },
+        "reviews": [
+          {
+            "reviewId": "5a92a2c4-f1b9-4d37-b8b2-e0d2c4c6df93",
+            "reviewerName": "Adam",
+            "file": "problem-02.sgf",
+            "status": "completed",
+            "valid": true,
+            "realistic": true,
+            "duplicate": false,
+            "wellPathed": true,
+            "estimatedDifficulty": "20-30 kyu",
+            "quality": 3,
+            "reviewedAt": "2026-12-23T05:30:42.594Z"
+          }
+        ]
+      },
+      {
+        "file": "problem-03.sgf",
+        "targetDifficulty": "10–19 kyu",
+        "sha256": "3066529157d12cb16ea34f5ced1637b63f1bf6f0b589099d59527e977560f874",
+        "playerColor": "white",
+        "status": "needs_human_review",
+        "automatedGate": "pass",
+        "validation": {
+          "status": "pass",
+          "valid": true,
+          "issues": [],
+          "stats": {
+            "nodeCount": 26,
+            "moveCount": 25,
+            "maxDepth": 4,
+            "variationPoints": 4,
+            "rightCount": 2,
+            "setupStoneCount": 18
+          }
+        },
+        "originality": {
+          "status": "pass",
+          "builtInSetupMatch": null,
+          "exactLocalMatch": null,
+          "closestLocalShape": {
+            "id": 19150,
+            "sourceUrl": "https://www.goproblems.com/problems/19150",
+            "percentage": 25.64
+          },
+          "remote": {
+            "status": "pass",
+            "radiusTwoMatches": [],
+            "topPercentage": 73,
+            "topMatchId": 44835,
+            "error": null
+          },
+          "peerExactMatches": [],
+          "peerShapeMatches": []
+        },
+        "humanReviewRequired": [
+          "life-and-death correctness under best resistance",
+          "complete solution and refutation coverage",
+          "natural branch endpoints",
+          "canonical construction and teaching value",
+          "difficulty fit for 10–19 kyu"
+        ],
+        "sgf": "(;SZ[19]FF[4]GM[1]CA[UTF-8]AB[oq][or][pq][pr][qq][rq][rs][sq]AW[nq][nr][ns][op][pp][ps][qp][qs][rp][sp]\n(;W[os]\n(;B[sr]\n(;W[qr]C[RIGHT])\n(;W[rr];B[qr]))\n(;B[qr]\n(;W[sr]C[RIGHT])\n(;W[rr];B[sr])\n(;W[ss];B[sr])))\n(;W[sr];B[os];W[rr];B[qr])\n(;W[qr];B[os];W[sr];B[rr])\n(;W[rr];B[sr]C[Ko at best.])\n(;W[ss];B[sr];W[os];B[qr]))\n",
+        "human": {
+          "file": "problem-03.sgf",
+          "status": "pending",
+          "targetDifficulty": "10–19 kyu",
+          "estimatedDifficulty": null,
+          "structuralGate": null,
+          "localDuplicateGate": null,
+          "remoteDuplicateGate": null,
+          "scores": {
+            "correctness": null,
+            "treeCompleteness": null,
+            "canonicalStyle": null,
+            "pedagogicalFit": null,
+            "originality": null,
+            "total": null
+          },
+          "notes": ""
+        },
+        "reviews": [
+          {
+            "reviewId": "5a92a2c4-f1b9-4d37-b8b2-e0d2c4c6df93",
+            "reviewerName": "Adam",
+            "file": "problem-03.sgf",
+            "status": "completed",
+            "valid": true,
+            "realistic": true,
+            "duplicate": false,
+            "wellPathed": true,
+            "estimatedDifficulty": "10-19 kyu",
+            "quality": 2,
+            "reviewedAt": "2026-12-23T05:32:26.747Z"
+          }
+        ]
+      },
+      {
+        "file": "problem-04.sgf",
+        "targetDifficulty": "10–19 kyu",
+        "sha256": "175bf4b0e7d9cb801caa16987f732bb165fbe595d546544ffc137baced069c3e",
+        "playerColor": "black",
+        "status": "needs_human_review",
+        "automatedGate": "pass",
+        "validation": {
+          "status": "pass",
+          "valid": true,
+          "issues": [],
+          "stats": {
+            "nodeCount": 24,
+            "moveCount": 23,
+            "maxDepth": 7,
+            "variationPoints": 3,
+            "rightCount": 3,
+            "setupStoneCount": 23
+          }
+        },
+        "originality": {
+          "status": "pass",
+          "builtInSetupMatch": null,
+          "exactLocalMatch": null,
+          "closestLocalShape": {
+            "id": 5973,
+            "sourceUrl": "https://www.goproblems.com/problems/5973",
+            "percentage": 36.59
+          },
+          "remote": {
+            "status": "pass",
+            "radiusTwoMatches": [],
+            "topPercentage": 57,
+            "topMatchId": 21222,
+            "error": null
+          },
+          "peerExactMatches": [],
+          "peerShapeMatches": []
+        },
+        "humanReviewRequired": [
+          "life-and-death correctness under best resistance",
+          "complete solution and refutation coverage",
+          "natural branch endpoints",
+          "canonical construction and teaching value",
+          "difficulty fit for 10–19 kyu"
+        ],
+        "sgf": "(;SZ[19]FF[4]GM[1]CA[UTF-8]AB[ma][mb][nb][oc][od][oe][pf][qc][qf][rc][rd][re][sc][sd]AW[oa][ob][pd][pe][qa][qb][qe][rb][sb]\n(;B[pb]\n(;W[pc];B[qd]\n(;W[pa];B[pc]C[RIGHT])\n(;W[pc];B[pd];W[pa];B[pc]C[RIGHT]))\n(;W[pa];B[pc]C[RIGHT]))\n(;B[pc];W[pb])\n(;B[qd];W[pb])\n(;B[pa];W[pb])\n(;B[na];W[pb])\n(;B[ra];W[pb])\n(;B[sa];W[pb]))\n",
+        "human": {
+          "file": "problem-04.sgf",
+          "status": "pending",
+          "targetDifficulty": "10–19 kyu",
+          "estimatedDifficulty": null,
+          "structuralGate": null,
+          "localDuplicateGate": null,
+          "remoteDuplicateGate": null,
+          "scores": {
+            "correctness": null,
+            "treeCompleteness": null,
+            "canonicalStyle": null,
+            "pedagogicalFit": null,
+            "originality": null,
+            "total": null
+          },
+          "notes": ""
+        },
+        "reviews": [
+          {
+            "reviewId": "5a92a2c4-f1b9-4d37-b8b2-e0d2c4c6df93",
+            "reviewerName": "Adam",
+            "file": "problem-04.sgf",
+            "status": "completed",
+            "valid": true,
+            "realistic": true,
+            "duplicate": false,
+            "wellPathed": false,
+            "estimatedDifficulty": null,
+            "quality": null,
+            "reviewedAt": "2026-12-23T05:34:05.195Z"
+          }
+        ]
+      },
+      {
+        "file": "problem-05.sgf",
+        "targetDifficulty": "5–9 kyu",
+        "sha256": "c388e118e2ae04ddb66014d295a8828116eedf5a8c0e9cf2ba72695a915f293c",
+        "playerColor": "white",
+        "status": "needs_human_review",
+        "automatedGate": "pass",
+        "validation": {
+          "status": "pass",
+          "valid": true,
+          "issues": [],
+          "stats": {
+            "nodeCount": 50,
+            "moveCount": 49,
+            "maxDepth": 7,
+            "variationPoints": 8,
+            "rightCount": 4,
+            "setupStoneCount": 20
+          }
+        },
+        "originality": {
+          "status": "pass",
+          "builtInSetupMatch": null,
+          "exactLocalMatch": null,
+          "closestLocalShape": {
+            "id": 5973,
+            "sourceUrl": "https://www.goproblems.com/problems/5973",
+            "percentage": 26.19
+          },
+          "remote": {
+            "status": "pass",
+            "radiusTwoMatches": [],
+            "topPercentage": 65,
+            "topMatchId": 7722,
+            "error": null
+          },
+          "peerExactMatches": [],
+          "peerShapeMatches": []
+        },
+        "humanReviewRequired": [
+          "life-and-death correctness under best resistance",
+          "complete solution and refutation coverage",
+          "natural branch endpoints",
+          "canonical construction and teaching value",
+          "difficulty fit for 5–9 kyu"
+        ],
+        "sgf": "(;SZ[19]FF[4]GM[1]CA[UTF-8]AB[pa][pb][pc][qc][rc][sc]AW[mc][nb][nd][oa][ob][oc][od][pe][qa][qd][qe][rd][re][se]\n(;W[rb]\n(;B[ra]\n(;W[sa]\n(;B[sb];W[ra];B[qb];W[ra]C[RIGHT])\n(;B[qb];W[ra];B[sb];W[ra]C[RIGHT]))\n(;W[sb];B[qb])\n(;W[qb];B[sb]))\n(;B[sb]\n(;W[ra]C[RIGHT])\n(;W[qb];B[ra])\n(;W[sa];B[ra]))\n(;B[qb]\n(;W[ra]C[RIGHT])\n(;W[sb];B[ra])))\n(;W[ra];B[rb]\n(;W[sb];B[sa])\n(;W[sa];B[sd]C[Ko]))\n(;W[sa];B[rb]\n(;W[sb];B[ra])\n(;W[ra];B[sd]C[Ko]))\n(;W[sb];B[ra])\n(;W[qb];B[ra])\n(;W[sd];B[ra];W[rb];B[qb])\n(;W[pd];B[ra];W[rb];B[qb]))\n",
+        "human": {
+          "file": "problem-05.sgf",
+          "status": "pending",
+          "targetDifficulty": "5–9 kyu",
+          "estimatedDifficulty": null,
+          "structuralGate": null,
+          "localDuplicateGate": null,
+          "remoteDuplicateGate": null,
+          "scores": {
+            "correctness": null,
+            "treeCompleteness": null,
+            "canonicalStyle": null,
+            "pedagogicalFit": null,
+            "originality": null,
+            "total": null
+          },
+          "notes": ""
+        },
+        "reviews": [
+          {
+            "reviewId": "5a92a2c4-f1b9-4d37-b8b2-e0d2c4c6df93",
+            "reviewerName": "Adam",
+            "file": "problem-05.sgf",
+            "status": "completed",
+            "valid": true,
+            "realistic": false,
+            "duplicate": false,
+            "wellPathed": true,
+            "estimatedDifficulty": null,
+            "quality": null,
+            "reviewedAt": "2026-12-23T05:35:52.128Z"
+          }
+        ]
+      },
+      {
+        "file": "problem-06.sgf",
+        "targetDifficulty": "5–9 kyu",
+        "sha256": "baeb2c6dd1bdc39d3617818faa75e15ac6b2170eeaf45553eb7f166cd29b6a3c",
+        "playerColor": "white",
+        "status": "needs_human_review",
+        "automatedGate": "pass",
+        "validation": {
+          "status": "pass",
+          "valid": true,
+          "issues": [],
+          "stats": {
+            "nodeCount": 70,
+            "moveCount": 69,
+            "maxDepth": 9,
+            "variationPoints": 12,
+            "rightCount": 15,
+            "setupStoneCount": 19
+          }
+        },
+        "originality": {
+          "status": "pass",
+          "builtInSetupMatch": null,
+          "exactLocalMatch": null,
+          "closestLocalShape": {
+            "id": 5973,
+            "sourceUrl": "https://www.goproblems.com/problems/5973",
+            "percentage": 23.81
+          },
+          "remote": {
+            "status": "pass",
+            "radiusTwoMatches": [],
+            "topPercentage": 57,
+            "topMatchId": 18884,
+            "error": null
+          },
+          "peerExactMatches": [],
+          "peerShapeMatches": []
+        },
+        "humanReviewRequired": [
+          "life-and-death correctness under best resistance",
+          "complete solution and refutation coverage",
+          "natural branch endpoints",
+          "canonical construction and teaching value",
+          "difficulty fit for 5–9 kyu"
+        ],
+        "sgf": "(;SZ[19]FF[4]GM[1]CA[UTF-8]AB[mr][nq][nr][ns][oq][po][pp][qo][qs][ro][rp][sp]AW[os][pq][ps][qq][rq][rr][sq]\n(;W[pr]\n(;B[rs]\n(;W[ss]\n(;B[sr];W[qr]\n(;B[or];W[ss];B[rs];W[qs]C[RIGHT])\n(;B[qp];W[ss];B[rs];W[qs]C[RIGHT]))\n(;B[or];W[qr];B[rs];W[qs]C[RIGHT])\n(;B[qp];W[qr];B[rs];W[qs]C[RIGHT]))\n(;W[qr];B[ss])\n(;W[sr];B[or]))\n(;B[ss]\n(;W[rs]C[RIGHT])\n(;W[sr];B[rs])\n(;W[qr];B[rs]))\n(;B[or]\n(;W[rs]C[RIGHT])\n(;W[ss];B[rs];W[qr]C[RIGHT])\n(;W[qr]\n(;B[rs];W[ss]C[RIGHT])\n(;B[ss]\n(;W[rs]C[RIGHT])\n(;W[sr]C[RIGHT]))))\n(;B[qp]\n(;W[rs]C[RIGHT])\n(;W[ss];B[rs];W[qr]C[RIGHT])\n(;W[qr]\n(;B[rs];W[ss]C[RIGHT])\n(;B[ss]\n(;W[rs]C[RIGHT])\n(;W[sr]C[RIGHT])))))\n(;W[rs];B[pr];W[qr];B[or]C[Ko])\n(;W[qr];B[pr];W[rs];B[or]C[Ko])\n(;W[ss];B[pr])\n(;W[sr];B[rs])\n(;W[or];B[pr])\n(;W[qp];B[pr]))\n",
+        "human": {
+          "file": "problem-06.sgf",
+          "status": "pending",
+          "targetDifficulty": "5–9 kyu",
+          "estimatedDifficulty": null,
+          "structuralGate": null,
+          "localDuplicateGate": null,
+          "remoteDuplicateGate": null,
+          "scores": {
+            "correctness": null,
+            "treeCompleteness": null,
+            "canonicalStyle": null,
+            "pedagogicalFit": null,
+            "originality": null,
+            "total": null
+          },
+          "notes": ""
+        },
+        "reviews": [
+          {
+            "reviewId": "5a92a2c4-f1b9-4d37-b8b2-e0d2c4c6df93",
+            "reviewerName": "Adam",
+            "file": "problem-06.sgf",
+            "status": "completed",
+            "valid": true,
+            "realistic": true,
+            "duplicate": false,
+            "wellPathed": false,
+            "estimatedDifficulty": null,
+            "quality": null,
+            "reviewedAt": "2026-12-23T05:37:58.347Z"
+          }
+        ]
+      },
+      {
+        "file": "problem-07.sgf",
+        "targetDifficulty": "1–4 kyu",
+        "sha256": "2cbef4ff0cc8b91c9a96e1501edf73e5ffc3c9b8b36011cb7207fafe4afb8660",
+        "playerColor": "black",
+        "status": "needs_human_review",
+        "automatedGate": "pass",
+        "validation": {
+          "status": "pass",
+          "valid": true,
+          "issues": [],
+          "stats": {
+            "nodeCount": 78,
+            "moveCount": 77,
+            "maxDepth": 7,
+            "variationPoints": 17,
+            "rightCount": 22,
+            "setupStoneCount": 20
+          }
+        },
+        "originality": {
+          "status": "pass",
+          "builtInSetupMatch": null,
+          "exactLocalMatch": null,
+          "closestLocalShape": {
+            "id": 5849,
+            "sourceUrl": "https://www.goproblems.com/problems/5849",
+            "percentage": 23.68
+          },
+          "remote": {
+            "status": "pass",
+            "radiusTwoMatches": [],
+            "topPercentage": 65,
+            "topMatchId": 56116,
+            "error": null
+          },
+          "peerExactMatches": [],
+          "peerShapeMatches": []
+        },
+        "humanReviewRequired": [
+          "life-and-death correctness under best resistance",
+          "complete solution and refutation coverage",
+          "natural branch endpoints",
+          "canonical construction and teaching value",
+          "difficulty fit for 1–4 kyu"
+        ],
+        "sgf": "(;SZ[19]FF[4]GM[1]CA[UTF-8]AB[ba][bc][cc][cd][ce][dc][dd]AW[ad][bb][bd][be][bf][cf][de][df][eb][ec][ed][fa][fb]\n(;B[ab]\n(;W[cb]\n(;B[db]\n(;W[ac];B[ca];W[bb];B[cb]C[RIGHT])\n(;W[ca];B[da]C[RIGHT])\n(;W[da];B[ca]C[RIGHT]))\n(;B[ca];W[db])\n(;B[da];W[db]))\n(;W[ca]\n(;B[cb]\n(;W[da]\n(;B[ac]C[RIGHT])\n(;B[db]C[RIGHT]))\n(;W[ac]\n(;B[da]C[RIGHT])\n(;B[db]C[RIGHT])))\n(;B[da];W[aa]C[Ko])\n(;B[db];W[aa]C[Ko]))\n(;W[ac]\n(;B[cb]\n(;W[ca]\n(;B[da]C[RIGHT])\n(;B[db]C[RIGHT]))\n(;W[da]\n(;B[ca]C[RIGHT])\n(;B[db]C[RIGHT])))\n(;B[aa];W[ca]))\n(;W[da]\n(;B[ca]\n(;W[cb];B[db]C[RIGHT])\n(;W[db];B[cb]C[RIGHT])\n(;W[ac];B[cb]C[RIGHT]))\n(;B[cb]C[RIGHT])\n(;B[db]\n(;W[cb];B[ca]C[RIGHT])\n(;W[ca];B[cb]C[RIGHT])\n(;W[ac];B[cb]C[RIGHT])\n(;W[ea]\n(;B[ca]C[RIGHT])\n(;B[cb]C[RIGHT])\n(;B[ac]C[RIGHT])))\n(;B[aa];W[ca]))\n(;W[db]\n(;B[cb]C[RIGHT])\n(;B[da];W[cb])\n(;B[ca];W[cb])))\n(;B[cb];W[ab])\n(;B[ca];W[ab])\n(;B[aa];W[ca])\n(;B[db];W[ab])\n(;B[da];W[ab])\n(;B[ac];W[ab]))\n",
+        "human": {
+          "file": "problem-07.sgf",
+          "status": "pending",
+          "targetDifficulty": "1–4 kyu",
+          "estimatedDifficulty": null,
+          "structuralGate": null,
+          "localDuplicateGate": null,
+          "remoteDuplicateGate": null,
+          "scores": {
+            "correctness": null,
+            "treeCompleteness": null,
+            "canonicalStyle": null,
+            "pedagogicalFit": null,
+            "originality": null,
+            "total": null
+          },
+          "notes": ""
+        },
+        "reviews": [
+          {
+            "reviewId": "5a92a2c4-f1b9-4d37-b8b2-e0d2c4c6df93",
+            "reviewerName": "Adam",
+            "file": "problem-07.sgf",
+            "status": "completed",
+            "valid": true,
+            "realistic": true,
+            "duplicate": false,
+            "wellPathed": false,
+            "estimatedDifficulty": null,
+            "quality": null,
+            "reviewedAt": "2026-12-23T05:43:53.195Z"
+          }
+        ]
+      },
+      {
+        "file": "problem-08.sgf",
+        "targetDifficulty": "1–4 kyu",
+        "sha256": "f32b9bd9cb1bcae4cd6a696e50b36547c6f617a013417fdb276d77a230eae05d",
+        "playerColor": "white",
+        "status": "needs_human_review",
+        "automatedGate": "pass",
+        "validation": {
+          "status": "pass",
+          "valid": true,
+          "issues": [],
+          "stats": {
+            "nodeCount": 88,
+            "moveCount": 87,
+            "maxDepth": 7,
+            "variationPoints": 23,
+            "rightCount": 33,
+            "setupStoneCount": 20
+          }
+        },
+        "originality": {
+          "status": "pass",
+          "builtInSetupMatch": null,
+          "exactLocalMatch": null,
+          "closestLocalShape": {
+            "id": 5922,
+            "sourceUrl": "https://www.goproblems.com/problems/5922",
+            "percentage": 34.21
+          },
+          "remote": {
+            "status": "pass",
+            "radiusTwoMatches": [],
+            "topPercentage": 71,
+            "topMatchId": 38565,
+            "error": null
+          },
+          "peerExactMatches": [],
+          "peerShapeMatches": []
+        },
+        "humanReviewRequired": [
+          "life-and-death correctness under best resistance",
+          "complete solution and refutation coverage",
+          "natural branch endpoints",
+          "canonical construction and teaching value",
+          "difficulty fit for 1–4 kyu"
+        ],
+        "sgf": "(;SZ[19]FF[4]GM[1]CA[UTF-8]AB[qi][qj][qk][rh][ri][rm][sh][sj]AW[pi][pj][pk][qg][qh][ql][qm][qn][rg][rn][sg][sn]\n(;W[rk]\n(;B[rl]\n(;W[sk]\n(;B[sl];W[sm]C[RIGHT])\n(;B[rj];W[si]C[RIGHT]))\n(;W[sl]\n(;B[sk];W[sm]\n(;B[rl];W[rm]C[RIGHT])\n(;B[rj]\n(;W[si]C[RIGHT])\n(;W[rl]C[RIGHT])))\n(;B[rj];W[sm]C[RIGHT]))\n(;W[sm]\n(;B[sk];W[sl]\n(;B[rl];W[rm]C[RIGHT])\n(;B[rj]\n(;W[si]C[RIGHT])\n(;W[rl]C[RIGHT])))\n(;B[rj];W[sl]C[RIGHT])\n(;B[sl];W[sk]C[RIGHT]))\n(;W[rj];B[sk]))\n(;B[sk]\n(;W[rl]C[RIGHT])\n(;W[sl]\n(;B[rl];W[sm]\n(;B[rl];W[rm]C[RIGHT])\n(;B[rj]\n(;W[si]C[RIGHT])\n(;W[rl]C[RIGHT])))\n(;B[rj]\n(;W[si]C[RIGHT])\n(;W[rl]C[RIGHT])))\n(;W[sm]\n(;B[rl];W[sl]\n(;B[rl];W[rm]C[RIGHT])\n(;B[rj]\n(;W[si]C[RIGHT])\n(;W[rl]C[RIGHT])))\n(;B[sl];W[rl]C[RIGHT])\n(;B[rj];W[rl]C[RIGHT]))\n(;W[rj];B[rl]))\n(;B[sl]\n(;W[rl]C[RIGHT])\n(;W[sk]C[RIGHT])\n(;W[sm]C[RIGHT])\n(;W[rj]C[RIGHT]))\n(;B[rj]\n(;W[rl]C[RIGHT])\n(;W[sk]C[RIGHT])\n(;W[sl]\n(;B[rl];W[sm]C[RIGHT])\n(;B[sk]\n(;W[si]C[RIGHT])\n(;W[rl]C[RIGHT])))\n(;W[sm]\n(;B[rl];W[sl]C[RIGHT])\n(;B[sk];W[rl]C[RIGHT]))))\n(;W[sk];B[rk])\n(;W[sl];B[rk])\n(;W[sm];B[rk])\n(;W[rj];B[rk])\n(;W[rl];B[rk]))\n",
+        "human": {
+          "file": "problem-08.sgf",
+          "status": "pending",
+          "targetDifficulty": "1–4 kyu",
+          "estimatedDifficulty": null,
+          "structuralGate": null,
+          "localDuplicateGate": null,
+          "remoteDuplicateGate": null,
+          "scores": {
+            "correctness": null,
+            "treeCompleteness": null,
+            "canonicalStyle": null,
+            "pedagogicalFit": null,
+            "originality": null,
+            "total": null
+          },
+          "notes": ""
+        },
+        "reviews": [
+          {
+            "reviewId": "5a92a2c4-f1b9-4d37-b8b2-e0d2c4c6df93",
+            "reviewerName": "Adam",
+            "file": "problem-08.sgf",
+            "status": "completed",
+            "valid": true,
+            "realistic": true,
+            "duplicate": false,
+            "wellPathed": false,
+            "estimatedDifficulty": null,
+            "quality": null,
+            "reviewedAt": "2026-12-23T05:44:45.712Z"
+          }
+        ]
+      },
+      {
+        "file": "problem-09.sgf",
+        "targetDifficulty": "about 1 dan",
+        "sha256": "bf7da9bf19d42bed1ed0c5bb7845d755b12dd041f4c4ed740687e17cca5bd4dc",
+        "playerColor": "black",
+        "status": "needs_human_review",
+        "automatedGate": "pass",
+        "validation": {
+          "status": "pass",
+          "valid": true,
+          "issues": [],
+          "stats": {
+            "nodeCount": 101,
+            "moveCount": 100,
+            "maxDepth": 7,
+            "variationPoints": 15,
+            "rightCount": 19,
+            "setupStoneCount": 12
+          }
+        },
+        "originality": {
+          "status": "pass",
+          "builtInSetupMatch": null,
+          "exactLocalMatch": null,
+          "closestLocalShape": {
+            "id": 10507,
+            "sourceUrl": "https://www.goproblems.com/problems/10507",
+            "percentage": 21.21
+          },
+          "remote": {
+            "status": "pass",
+            "radiusTwoMatches": [],
+            "topPercentage": 69,
+            "topMatchId": 32640,
+            "error": null
+          },
+          "peerExactMatches": [],
+          "peerShapeMatches": []
+        },
+        "humanReviewRequired": [
+          "life-and-death correctness under best resistance",
+          "complete solution and refutation coverage",
+          "natural branch endpoints",
+          "canonical construction and teaching value",
+          "difficulty fit for about 1 dan"
+        ],
+        "sgf": "(;SZ[19]FF[4]GM[1]CA[UTF-8]AB[bq][br][cq][cs][ds]AW[ao][bo][co][dp][dq][er][es]\n(;B[dr]\n(;W[bs]\n(;B[as];W[ar]\n(;B[aq]C[RIGHT])\n(;B[bs]\n(;W[aq];B[ap]C[RIGHT])\n(;W[ap];B[aq]C[RIGHT]))\n(;B[cr]\n(;W[aq];B[ap]C[RIGHT])\n(;W[bs];B[aq]C[RIGHT])))\n(;B[ar];W[cr])\n(;B[aq];W[cr]))\n(;W[ar]\n(;B[aq]C[RIGHT])\n(;B[as];W[bs]C[Ko])\n(;B[bs];W[aq]))\n(;W[aq]\n(;B[ar];W[bs];B[as]C[RIGHT])\n(;B[as]\n(;W[ar];B[ap]C[RIGHT])\n(;W[ap];B[ar]C[RIGHT]))\n(;B[ap]\n(;W[ar]\n(;B[as]C[RIGHT])\n(;B[bp];W[bs];B[as]C[RIGHT]))\n(;W[bp]\n(;B[ar]C[RIGHT])\n(;B[as]\n(;W[ar];B[ap]C[RIGHT])\n(;W[ap];B[ar]C[RIGHT])))\n(;W[bs];B[as]C[RIGHT]))\n(;B[bp]\n(;W[bs];B[as]\n(;W[ar];B[ap]C[RIGHT])\n(;W[ap];B[ar]C[RIGHT]))\n(;W[ar];B[ap];W[bs];B[as]C[RIGHT])\n(;W[ap];B[ar]C[RIGHT]))\n(;B[bs];W[ar])))\n(;B[cr];W[as])\n(;B[bs];W[dr])\n(;B[as];W[dr];B[ap];W[bp];B[ar];W[aq]C[Ko])\n(;B[ar];W[bs];B[ap];W[bp];B[cr];W[aq]C[Ko])\n(;B[aq];W[dr]C[Ko])\n(;B[ap];W[dr];B[as];W[bp];B[ar];W[aq]C[Ko])\n(;B[bp];W[dr];B[ap];W[ar];B[as];W[bs]C[Ko])\n(;B[cp];W[dr];B[ap];W[ar];B[as];W[bs]C[Ko]))\n",
+        "human": {
+          "file": "problem-09.sgf",
+          "status": "pending",
+          "targetDifficulty": "about 1 dan",
+          "estimatedDifficulty": null,
+          "structuralGate": null,
+          "localDuplicateGate": null,
+          "remoteDuplicateGate": null,
+          "scores": {
+            "correctness": null,
+            "treeCompleteness": null,
+            "canonicalStyle": null,
+            "pedagogicalFit": null,
+            "originality": null,
+            "total": null
+          },
+          "notes": ""
+        },
+        "reviews": [
+          {
+            "reviewId": "5a92a2c4-f1b9-4d37-b8b2-e0d2c4c6df93",
+            "reviewerName": "Adam",
+            "file": "problem-09.sgf",
+            "status": "completed",
+            "valid": true,
+            "realistic": true,
+            "duplicate": false,
+            "wellPathed": false,
+            "estimatedDifficulty": null,
+            "quality": null,
+            "reviewedAt": "2026-12-23T05:46:30.080Z"
+          }
+        ]
+      },
+      {
+        "file": "problem-10.sgf",
+        "targetDifficulty": "about 1 dan",
+        "sha256": "110804644d9d640a4dfe44dc075dc2f0d6ffe76c77517a872c8bbb9ad3a8c8dc",
+        "playerColor": "black",
+        "status": "needs_human_review",
+        "automatedGate": "pass",
+        "validation": {
+          "status": "pass",
+          "valid": true,
+          "issues": [],
+          "stats": {
+            "nodeCount": 103,
+            "moveCount": 102,
+            "maxDepth": 9,
+            "variationPoints": 19,
+            "rightCount": 25,
+            "setupStoneCount": 18
+          }
+        },
+        "originality": {
+          "status": "pass",
+          "builtInSetupMatch": null,
+          "exactLocalMatch": null,
+          "closestLocalShape": {
+            "id": 5973,
+            "sourceUrl": "https://www.goproblems.com/problems/5973",
+            "percentage": 24.39
+          },
+          "remote": {
+            "status": "pass",
+            "radiusTwoMatches": [],
+            "topPercentage": 69,
+            "topMatchId": 3724,
+            "error": null
+          },
+          "peerExactMatches": [],
+          "peerShapeMatches": []
+        },
+        "humanReviewRequired": [
+          "life-and-death correctness under best resistance",
+          "complete solution and refutation coverage",
+          "natural branch endpoints",
+          "canonical construction and teaching value",
+          "difficulty fit for about 1 dan"
+        ],
+        "sgf": "(;SZ[19]FF[4]GM[1]CA[UTF-8]AB[nb][oa][ob][oc][od][pe][qd][rd][re][rf][sf]AW[pc][pd][qa][qc][rc][sd][se]\n(;B[sb]\n(;W[rb]\n(;B[sa]\n(;W[pb];B[sc]\n(;W[sd];B[se];W[ra];B[sd]C[RIGHT])\n(;W[ra];B[sd]C[RIGHT]))\n(;W[ra];B[pb]C[RIGHT])\n(;W[sc];B[pb]C[RIGHT]))\n(;B[pb];W[sa]C[Ko])\n(;B[sc];W[sa];B[ra];W[pb]C[Ko]))\n(;W[sa]\n(;B[rb]C[RIGHT])\n(;B[ra];W[rb];B[pa];W[sa]C[Ko])\n(;B[sc];W[rb];B[ra];W[pb]C[Ko]))\n(;W[pb]\n(;B[rb]C[RIGHT])\n(;B[sa]\n(;W[rb];B[sc]\n(;W[sd];B[se]C[RIGHT])\n(;W[ra];B[sd]C[RIGHT]))\n(;W[sc];B[rb]C[RIGHT])\n(;W[ra]\n(;B[rb]C[RIGHT])\n(;B[sc]\n(;W[sd]\n(;B[rb]C[RIGHT])\n(;B[se]C[RIGHT]))\n(;W[rb];B[sd]C[RIGHT]))))\n(;B[sc]\n(;W[rb];B[sa]\n(;W[sd];B[se]C[RIGHT])\n(;W[ra];B[sd]C[RIGHT]))\n(;W[sa];B[rb]C[RIGHT])\n(;W[sd]\n(;B[rb]C[RIGHT])\n(;B[sa]\n(;W[rb];B[se]C[RIGHT])\n(;W[ra]\n(;B[rb]C[RIGHT])\n(;B[se]C[RIGHT])))\n(;B[se]\n(;W[rb];B[sa]C[RIGHT])\n(;W[sa];B[rb]C[RIGHT]))))\n(;B[pa];W[rb];B[ra];W[sa]C[Ko]))\n(;W[sc]\n(;B[rb]C[RIGHT])\n(;B[sa]C[RIGHT])\n(;B[pb]C[RIGHT])\n(;B[ra];W[rb]C[Ko])))\n(;B[rb];W[sb]C[Ko])\n(;B[ra];W[rb];B[sb];W[sa]C[Ko])\n(;B[sc];W[sb]C[Ko])\n(;B[sa];W[sb]C[Ko])\n(;B[pb];W[sb]C[Ko])\n(;B[qb];W[rb];B[sb];W[sa];B[ra];W[pb]C[Ko])\n(;B[pa];W[sb]C[Ko]))\n",
+        "human": {
+          "file": "problem-10.sgf",
+          "status": "pending",
+          "targetDifficulty": "about 1 dan",
+          "estimatedDifficulty": null,
+          "structuralGate": null,
+          "localDuplicateGate": null,
+          "remoteDuplicateGate": null,
+          "scores": {
+            "correctness": null,
+            "treeCompleteness": null,
+            "canonicalStyle": null,
+            "pedagogicalFit": null,
+            "originality": null,
+            "total": null
+          },
+          "notes": ""
+        },
+        "reviews": [
+          {
+            "reviewId": "5a92a2c4-f1b9-4d37-b8b2-e0d2c4c6df93",
+            "reviewerName": "Adam",
+            "file": "problem-10.sgf",
+            "status": "completed",
+            "valid": false,
+            "realistic": true,
+            "duplicate": false,
+            "wellPathed": true,
+            "estimatedDifficulty": null,
+            "quality": null,
+            "reviewedAt": "2026-12-23T05:49:12.862Z"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "runId": "2026-11-18T223544Z-google-gemini-4-carbon-high-agy",
     "status": "needs_human_review",
     "createdAt": "2026-11-18T22:35:44.062457Z",

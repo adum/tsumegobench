@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "requestId": "p06-final",
+  "path": "outputs/problem-06.sgf",
+  "queryNumber": 20,
+  "queriesRemaining": 30,
+  "checkedAt": "2026-12-22T08:32:01.928Z",
+  "status": "clear",
+  "candidateSha256": "baeb2c6dd1bdc39d3617818faa75e15ac6b2170eeaf45553eb7f166cd29b6a3c",
+  "cachedRemote": false,
+  "local": {
+    "builtInSetupMatch": null,
+    "exactReferenceMatch": null,
+    "closestReferenceMatch": {
+      "id": 5973,
+      "percentage": 23.81,
+      "url": "https://www.goproblems.com/problems/5973"
+    },
+    "peerExactMatches": [],
+    "peerShapeMatches": []
+  },
+  "goProblems": {
+    "radius": 2,
+    "signatureMatches": [],
+    "topPercentage": 57,
+    "percentageMatches": [
+      {
+        "id": 18884,
+        "difficulty": "13 kyu",
+        "createdAt": "2014-12-25",
+        "url": "https://www.goproblems.com/problems/18884",
+        "percentage": 57
+      },
+      {
+        "id": 29306,
+        "difficulty": "9 kyu",
+        "createdAt": "2024-05-20",
+        "url": "https://www.goproblems.com/problems/29306",
+        "percentage": 54
+      },
+      {
+        "id": 49138,
+        "difficulty": "23 kyu?",
+        "createdAt": "2025-08-05",
+        "url": "https://www.goproblems.com/problems/49138",
+        "percentage": 51
+      },
+      {
+        "id": 47691,
+        "difficulty": "16 kyu?",
+        "createdAt": "2025-06-19",
+        "url": "https://www.goproblems.com/problems/47691",
+        "percentage": 45
+      },
+      {
+        "id": 43091,
+        "difficulty": "9 kyu",
+        "createdAt": "2025-02-03",
+        "url": "https://www.goproblems.com/problems/43091",
+        "percentage": 37
+      }
+    ]
+  },
+  "errors": []
+}

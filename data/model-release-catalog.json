@@ -64,6 +64,14 @@
   ],
   "localAdditions": [
     {
+      "family": "Claude",
+      "name": "Claude Opus 5.6",
+      "releaseDate": "2026-12-21",
+      "origin": "America",
+      "openWeights": false,
+      "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
+    {
       "family": "Gemini",
       "name": "Gemini 4 Carbon",
       "releaseDate": "2026-11-10",

@@ -1,0 +1,14 @@
+added outside points: 0
+   N O P Q R S T
+19 X . O . O . . 
+18 X X O . O O O 
+17 , , X . X X X 
+16 , , X O . X X 
+15 , , X O O X , 
+14 , , , X X , , 
+first B defender W KILL region 7 steps 2
+winning first moves (solver): ['Q18'] accepted: ['Q18'] | if solver passes: alive
+first moves not in tree (all fail): []
+nodes 24 maxdepth 7 RIGHT leaves 3 wrong leaves 6
+ERRORS: none
+  note: wall chain R17(6) outside liberties 2 total 4

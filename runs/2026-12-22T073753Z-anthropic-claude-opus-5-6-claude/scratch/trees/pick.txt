@@ -1,0 +1,17 @@
+w4 W
+  O X . X . . . O
+  O X X . . . X O
+    O X X X O O O
+      O O O   O
+w2 W
+  O X X . . . X O
+    O . X X X X O
+      O X O . . O
+        O . O O
+          O
+w8 W
+    O X . . X O O
+  O . . X . X O
+    O O O X . . O
+      O O X X X O
+          O O O

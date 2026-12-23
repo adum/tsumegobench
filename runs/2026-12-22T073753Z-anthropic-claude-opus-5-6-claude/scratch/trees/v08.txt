@@ -1,0 +1,15 @@
+added outside points: 0
+   Q R S T
+13 , O O O 
+12 O X X X 
+11 O X . . 
+10 O X . . 
+ 9 , O X . 
+ 8 , O . . 
+ 7 , O X X 
+ 6 , , O O 
+first W defender B KILL region 7 steps 2
+winning first moves (solver): ['T10'] accepted: ['T10'] | if solver passes: alive
+first moves not in tree (all fail): []
+nodes 89 maxdepth 9 RIGHT leaves 22 wrong leaves 13
+ERRORS: none

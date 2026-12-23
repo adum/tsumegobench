@@ -1,0 +1,13 @@
+   G H J K L M N O P
+19 , , O . X . X . O 
+18 , O O . . X X O , 
+17 O X X X X X O , , 
+16 , O O O O O , , , 
+y14b first W nodes 7
+K18 +
+K19
+ K18
+O19
+ K18
+L18
+ K18

@@ -1,0 +1,13 @@
+added outside points: 0
+   P Q R S T
+19 X . O . . 
+18 X . . . . 
+17 X O O O . 
+16 X O X X O 
+15 , X , X O 
+14 , , , X X 
+first B defender W KILL region 8 steps 2
+winning first moves (solver): ['T18'] accepted: ['T18'] | if solver passes: ko
+first moves not in tree (all fail): []
+nodes 103 maxdepth 9 RIGHT leaves 25 wrong leaves 13
+ERRORS: none

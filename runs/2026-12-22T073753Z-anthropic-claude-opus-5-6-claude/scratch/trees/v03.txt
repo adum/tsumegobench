@@ -1,0 +1,11 @@
+added outside points: 0
+   O P Q R S T
+ 4 , O O O O O 
+ 3 O X X X X X 
+ 2 O X X . . . 
+ 1 O . O O X . 
+first W defender B KILL region 5 steps 2
+winning first moves (solver): ['P1'] accepted: ['P1'] | if solver passes: alive
+first moves not in tree (all fail): []
+nodes 26 maxdepth 4 RIGHT leaves 2 wrong leaves 7
+ERRORS: none

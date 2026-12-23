@@ -1,0 +1,91 @@
+   G H J K L M N O
+19 O X . . . . X O 
+18 O X . . X . X O 
+17 O X X X O O O , 
+16 , O O O , , , , 
+k1b first W nodes 85
+K19
+ K18
+  M18
+   J19
+    L19
+     M19
+      L19
+       M19
+        N19 +   ~omitted K19
+   L19
+    J19 +
+   M19
+    J19 +
+    L19 +
+  J19
+   M18  # Seki
+  L19
+   M18  # Seki
+ M18
+  K18 +
+  M19
+   K18
+  L19
+   K18  # Seki
+ L19
+  K18 +
+  M18 +
+  M19
+   K18
+  J19
+   M18
+ J19
+  K18 +
+  L19
+   K18
+    M18
+     M19
+      L19
+       M19
+        N19 +   ~omitted K19
+   M19
+    K18 +
+    M18 +
+   M18
+    K18 +
+  M18
+   K18
+    L19
+     M19
+      L19
+       M19
+        N19 +   ~omitted K19
+   L19
+    K18 +
+   M19
+    K18 +
+    L19 +
+  J18
+   K18
+  M19
+   K18
+J19
+ K19  # Ko
+L19
+ K19
+  M18
+   M19
+    L19
+     J18
+      N19
+       M19  # Ko
+M19
+ K19  # Ko
+J18
+ K19  # Ko
+K18
+ K19  # Ko
+M18
+ K19
+  L19
+   M19
+    L19
+     J18
+      N19
+       M19  # Ko

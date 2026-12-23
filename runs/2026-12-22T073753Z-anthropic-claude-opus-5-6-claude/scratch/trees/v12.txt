@@ -1,0 +1,31 @@
+   A B C D E F G
+19 . X O . O , , 
+18 . . . X O O , 
+17 X X . X O O O 
+16 O O . O O . O 
+15 , O , O O , , 
+v12 first W nodes 24
+A19
+ C16
+D19
+ C16
+  C18
+   C17
+A18
+ C16
+B18
+ C16
+  C17
+   C18
+C18
+ C17
+  D19
+   C16
+C17
+ C18
+C16
+ D19
+  C18
+   C17
+F16
+ C18

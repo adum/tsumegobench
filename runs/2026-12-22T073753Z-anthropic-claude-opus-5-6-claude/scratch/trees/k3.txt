@@ -1,0 +1,79 @@
+   A B C D E F G
+19 O X . . . X O 
+18 O . . O . X O 
+17 O X X O X X O 
+16 O O X X X O , 
+15 , , O . . O , 
+14 , , , O O , , 
+k3 first W nodes 71
+B18
+ C18
+  D19 +
+  C19
+   D19
+    E19
+     E18
+      D19
+       B19
+        D19 +
+   E18
+    D19 +
+  E18
+   D19  # ko
+  E19
+   C19
+ D19
+  C18 +
+  C19
+   C18
+    E19
+     E18
+      D19
+       B19
+        D19 +
+   E18
+    C18 +
+    E19
+     C18
+      D19
+       B19
+        D19 +
+  E19
+   C18
+    C19
+     E18
+      D19
+       B19
+        D19 +
+   C19
+    C18 +
+   E18
+    C18 +
+  E18
+   C18  # ko
+C19
+ B18  # ko
+  C18
+   D19
+D19
+ B18  # seki
+E19
+ C19
+  B18
+   C18
+C18
+ B18  # seki
+  C19
+   D19
+E18
+ B18  # seki
+  E19
+   D19
+D15
+ B18  # seki
+  C18
+   D19  # seki
+E15
+ B18  # seki
+  C18
+   D19  # seki

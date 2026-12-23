@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "requestId": "p05-final",
+  "path": "outputs/problem-05.sgf",
+  "queryNumber": 19,
+  "queriesRemaining": 31,
+  "checkedAt": "2026-12-22T08:32:01.566Z",
+  "status": "clear",
+  "candidateSha256": "c388e118e2ae04ddb66014d295a8828116eedf5a8c0e9cf2ba72695a915f293c",
+  "cachedRemote": false,
+  "local": {
+    "builtInSetupMatch": null,
+    "exactReferenceMatch": null,
+    "closestReferenceMatch": {
+      "id": 5973,
+      "percentage": 26.19,
+      "url": "https://www.goproblems.com/problems/5973"
+    },
+    "peerExactMatches": [],
+    "peerShapeMatches": []
+  },
+  "goProblems": {
+    "radius": 2,
+    "signatureMatches": [],
+    "topPercentage": 65,
+    "percentageMatches": [
+      {
+        "id": 7722,
+        "difficulty": "10 kyu",
+        "createdAt": "2005-11-29",
+        "url": "https://www.goproblems.com/problems/7722",
+        "percentage": 65
+      },
+      {
+        "id": 19466,
+        "difficulty": "17 kyu",
+        "createdAt": "2015-04-15",
+        "url": "https://www.goproblems.com/problems/19466",
+        "percentage": 63
+      },
+      {
+        "id": 6428,
+        "difficulty": "15 kyu",
+        "createdAt": "2005-04-29",
+        "url": "https://www.goproblems.com/problems/6428",
+        "percentage": 61
+      },
+      {
+        "id": 53820,
+        "difficulty": "18 kyu?",
+        "createdAt": "2025-12-18",
+        "url": "https://www.goproblems.com/problems/53820",
+        "percentage": 61
+      },
+      {
+        "id": 59942,
+        "difficulty": "5 kyu?",
+        "createdAt": "2026-06-12",
+        "url": "https://www.goproblems.com/problems/59942",
+        "percentage": 61
+      },
+      {
+        "id": 6906,
+        "difficulty": "13 kyu",
+        "createdAt": "2005-07-13",
+        "url": "https://www.goproblems.com/problems/6906",
+        "percentage": 60
+      },
+      {
+        "id": 27693,
+        "difficulty": "6 dan",
+        "createdAt": "2024-04-26",
+        "url": "https://www.goproblems.com/problems/27693",
+        "percentage": 60
+      },
+      {
+        "id": 46273,
+        "difficulty": "23 kyu?",
+        "createdAt": "2025-05-04",
+        "url": "https://www.goproblems.com/problems/46273",
+        "percentage": 60
+      },
+      {
+        "id": 54547,
+        "difficulty": "4 dan?",
+        "createdAt": "2026-01-12",
+        "url": "https://www.goproblems.com/problems/54547",
+        "percentage": 60
+      },
+      {
+        "id": 47071,
+        "difficulty": "4 kyu?",
+        "createdAt": "2025-05-27",
+        "url": "https://www.goproblems.com/problems/47071",
+        "percentage": 59
+      },
+      {
+        "id": 14424,
+        "difficulty": "20 kyu",
+        "createdAt": "2011-01-06",
+        "url": "https://www.goproblems.com/problems/14424",
+        "percentage": 57
+      },
+      {
+        "id": 27329,
+        "difficulty": "6 kyu?",
+        "createdAt": "2024-04-15",
+        "url": "https://www.goproblems.com/problems/27329",
+        "percentage": 57
+      },
+      {
+        "id": 29200,
+        "difficulty": "22 kyu",
+        "createdAt": "2024-05-17",
+        "url": "https://www.goproblems.com/problems/29200",
+        "percentage": 57
+      },
+      {
+        "id": 57205,
+        "difficulty": "19 kyu?",
+        "createdAt": "2026-03-27",
+        "url": "https://www.goproblems.com/problems/57205",
+        "percentage": 57
+      },
+      {
+        "id": 39831,
+        "difficulty": "2 kyu",
+        "createdAt": "2024-11-11",
+        "url": "https://www.goproblems.com/problems/39831",
+        "percentage": 56
+      },
+      {
+        "id": 47150,
+        "difficulty": "17 kyu?",
+        "createdAt": "2025-05-30",
+        "url": "https://www.goproblems.com/problems/47150",
+        "percentage": 56
+      },
+      {
+        "id": 18866,
+        "difficulty": "10 kyu",
+        "createdAt": "2014-12-24",
+        "url": "https://www.goproblems.com/problems/18866",
+        "percentage": 53
+      },
+      {
+        "id": 7123,
+        "difficulty": "11 kyu",
+        "createdAt": "2005-08-21",
+        "url": "https://www.goproblems.com/problems/7123",
+        "percentage": 53
+      },
+      {
+        "id": 33205,
+        "difficulty": "2 dan",
+        "createdAt": "2024-07-22",
+        "url": "https://www.goproblems.com/problems/33205",
+        "percentage": 52
+      },
+      {
+        "id": 35097,
+        "difficulty": "4 kyu",
+        "createdAt": "2024-08-17",
+        "url": "https://www.goproblems.com/problems/35097",
+        "percentage": 52
+      }
+    ]
+  },
+  "errors": []
+}

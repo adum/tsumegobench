@@ -1,0 +1,12 @@
+added outside points: 0
+   A B C D E F
+ 5 O O , , , , 
+ 4 . O , , , , 
+ 3 X X O O O O 
+ 2 . . X . X O 
+ 1 . . . . X O 
+first B defender B LIVE region 8 steps 2
+winning first moves (solver): ['B1'] accepted: ['B1'] | if solver passes: dead
+first moves not in tree (all fail): ['A4']
+nodes 111 maxdepth 9 RIGHT leaves 29 wrong leaves 13
+ERRORS: none

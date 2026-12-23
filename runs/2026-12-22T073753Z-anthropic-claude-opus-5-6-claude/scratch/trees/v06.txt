@@ -1,0 +1,16 @@
+added outside points: 5
+   O P Q R S T
+ 9 , , , , , , 
+ 8 , , , , , . 
+ 7 , , , , . . 
+ 6 , , , . . . 
+ 5 , , X X X . 
+ 4 , , X . X X 
+ 3 X X O O O O 
+ 2 X . . . O . 
+ 1 X O O X . . 
+first W defender W LIVE region 14 steps 2
+winning first moves (solver): ['Q2'] accepted: ['Q2'] | if solver passes: dead
+first moves not in tree (all fail): ['T8', 'S7', 'T7', 'R6', 'S6', 'T6', 'T5']
+nodes 70 maxdepth 9 RIGHT leaves 15 wrong leaves 10
+ERRORS: none

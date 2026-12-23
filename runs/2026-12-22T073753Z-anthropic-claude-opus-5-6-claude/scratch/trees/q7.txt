@@ -1,0 +1,4 @@
+k1b K18 K19 -> None
+k1b J19 K19 -> None
+k1b J18 K19 -> None
+k1b M19 K19 -> None

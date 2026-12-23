@@ -1,0 +1,29 @@
+All 10 problems are written to `outputs/`, and each file as it stands now has a `clear` originality result. That took 25 of the 50 queries.
+
+| File | To play | Goal | Target | Nodes | Longest line |
+|---|---|---|---|---|---|
+| 01 | Black | live | 20–30 kyu | 20 | 4 |
+| 02 | White | kill (side) | 20–30 kyu | 8 | 2 |
+| 03 | White | kill | 10–19 kyu | 26 | 4 |
+| 04 | Black | kill | 10–19 kyu | 24 | 7 |
+| 05 | White | kill | 5–9 kyu | 50 | 7 |
+| 06 | White | live | 5–9 kyu | 70 | 9 |
+| 07 | Black | live | 1–4 kyu | 78 | 7 |
+| 08 | White | kill (side) | 1–4 kyu | 88 | 7 |
+| 09 | Black | live | about 1 dan | 101 | 7 |
+| 10 | Black | kill | about 1 dan | 103 | 9 |
+
+**How they were made:** I wrote a local life-and-death solver and a generator in `scratch/`, then chose positions for natural shape and edited the trees by hand.
+
+**What was checked:** a separate script re-read each final SGF and found no errors:
+- Every problem has exactly one correct first move.
+- Every `RIGHT` endpoint holds, and every wrong line fails.
+- No correct reply is missing at any position shown in the trees.
+
+**Limits of the checking:**
+- **Solver:** its results rest mainly on my own program. It agreed with three of the reference problems, and a separate brute-force check agreed on early versions of 01–03. The larger positions were too big to brute-force.
+- **Surrounding stones:** the solver treats the outer walls as safe, as is usual for this kind of problem.
+- **Ko lines:** some wrong lines end at the key refuting move with a "Ko" comment, before the ko is played out on the board.
+- **Difficulty:** the levels are my targets, not measured ratings.
+
+**Replaced along the way:** one candidate matched an existing GoProblems problem, and another came back as `review` at 82% similarity. I swapped both for different positions.
