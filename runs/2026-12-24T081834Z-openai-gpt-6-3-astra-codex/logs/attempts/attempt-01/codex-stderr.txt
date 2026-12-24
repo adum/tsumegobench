@@ -1,0 +1,2 @@
+Warning: -c/--config for web_search is deprecated. Use --web-search <MODE>.
+Warning: -c/--config for model_reasoning_effort is deprecated. Use --effort <LEVEL>.

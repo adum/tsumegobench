@@ -64,6 +64,14 @@
   ],
   "localAdditions": [
     {
+      "family": "ChatGPT / Codex",
+      "name": "GPT-6.3 Astra",
+      "releaseDate": "2026-12-11",
+      "origin": "America",
+      "openWeights": false,
+      "source": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
       "family": "Claude",
       "name": "Claude Opus 5.6",
       "releaseDate": "2026-12-21",

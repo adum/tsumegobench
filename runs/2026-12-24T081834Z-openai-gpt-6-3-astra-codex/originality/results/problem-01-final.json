@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "requestId": "problem-01-final",
+  "path": "outputs/problem-01.sgf",
+  "queryNumber": 17,
+  "queriesRemaining": 33,
+  "checkedAt": "2026-12-24T09:30:30.127Z",
+  "status": "clear",
+  "candidateSha256": "bdf307e8ef545d1cdc8e5e3d8d0d92622fcc3fc58bbd77b2f416390ec14a4cd0",
+  "cachedRemote": true,
+  "local": {
+    "builtInSetupMatch": null,
+    "exactReferenceMatch": null,
+    "closestReferenceMatch": {
+      "id": 10507,
+      "percentage": 31.58,
+      "url": "https://www.goproblems.com/problems/10507"
+    },
+    "peerExactMatches": [],
+    "peerShapeMatches": []
+  },
+  "goProblems": {
+    "radius": 2,
+    "signatureMatches": [],
+    "topPercentage": 57,
+    "percentageMatches": [
+      {
+        "id": 14598,
+        "difficulty": "1 kyu",
+        "createdAt": "2011-03-05",
+        "url": "https://www.goproblems.com/problems/14598",
+        "percentage": 57
+      },
+      {
+        "id": 44598,
+        "difficulty": "27 kyu?",
+        "createdAt": "2025-03-26",
+        "url": "https://www.goproblems.com/problems/44598",
+        "percentage": 55
+      },
+      {
+        "id": 33064,
+        "difficulty": "26 kyu",
+        "createdAt": "2024-07-20",
+        "url": "https://www.goproblems.com/problems/33064",
+        "percentage": 52
+      },
+      {
+        "id": 55349,
+        "difficulty": "15 kyu?",
+        "createdAt": "2026-02-01",
+        "url": "https://www.goproblems.com/problems/55349",
+        "percentage": 50
+      },
+      {
+        "id": 45801,
+        "difficulty": "29 kyu",
+        "createdAt": "2025-04-23",
+        "url": "https://www.goproblems.com/problems/45801",
+        "percentage": 46
+      },
+      {
+        "id": 45490,
+        "difficulty": "25 kyu",
+        "createdAt": "2025-04-15",
+        "url": "https://www.goproblems.com/problems/45490",
+        "percentage": 43
+      },
+      {
+        "id": 39895,
+        "difficulty": "2 dan",
+        "createdAt": "2024-11-12",
+        "url": "https://www.goproblems.com/problems/39895",
+        "percentage": 35
+      }
+    ]
+  },
+  "errors": []
+}
