@@ -258,12 +258,12 @@
       "family": "OpenAI",
       "releaseDate": "2026-12-11",
       "icon": "/provider-icons/openai.svg",
-      "score": 2,
-      "passedProblems": 2,
+      "score": 4,
+      "passedProblems": 4,
       "problemCount": 10,
-      "runCount": 1,
-      "bestRunId": "2026-12-24T081834Z-openai-gpt-6-3-astra-codex",
-      "bestRunCreatedAt": "2026-12-24T08:18:34.983750Z"
+      "runCount": 2,
+      "bestRunId": "2026-12-26T184958Z-openai-gpt-6-3-astra-codex",
+      "bestRunCreatedAt": "2026-12-26T18:49:58.011092Z"
     },
     {
       "id": "claude-opus-5.6",
